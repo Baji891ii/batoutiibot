@@ -1,0 +1,19 @@
+{
+  "name": "batoot-whatsapp-protection-bot",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Arabic WhatsApp group protection bot named Batoot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.18",
+    "pino": "^9.6.0",
+    "qrcode-terminal": "^0.12.0",
+    "sharp": "^0.33.5"
+  }
+}
